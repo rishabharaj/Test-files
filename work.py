@@ -1,0 +1,1 @@
+print("Today is a day, when i thought ....life is really worst when you stuck in a code ")
